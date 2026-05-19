@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Parser</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="left-section">
+
+            <h1>AI Resume Parser</h1>
+
+            <p>
+                Upload resumes and extract candidate details instantly using
+                Artificial Intelligence and NLP.
+            </p>
+
+            <ul>
+                <li>✔ Extract Name</li>
+                <li>✔ Extract Email</li>
+                <li>✔ Extract Skills</li>
+                <li>✔ Extract Education</li>
+                <li>✔ AI-Based Parsing</li>
+            </ul>
+
+        </div>
+
+        <div class="right-section">
+
+            <div class="upload-box">
+
+                <h2>Upload Resume</h2>
+
+                <form action="/upload" method="POST" enctype="multipart/form-data">
+
+                    <input type="file" name="resume" required>
+
+                    <button type="submit">
+                        Parse Resume
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

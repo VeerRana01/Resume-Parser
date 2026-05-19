@@ -1,0 +1,21 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container{
+    width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button{
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
